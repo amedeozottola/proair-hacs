@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect your ProAir account",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "pin": {
+        "title": "Control unit PIN",
+        "description": "The online PIN of your ProAir control unit (factory default is often 1234).",
+        "data": {
+          "pin": "PIN"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update your ProAir credentials",
+        "description": "The session for {email} is no longer valid. Please enter your password again.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid email or password",
+      "invalid_pin": "Invalid PIN for this control unit",
+      "cannot_connect": "Unable to reach the ProAir service",
+      "no_control_units": "No control units found on this account"
+    },
+    "abort": {
+      "already_configured": "This ProAir account is already configured",
+      "reauth_successful": "Re-authentication successful"
+    }
+  }
+}

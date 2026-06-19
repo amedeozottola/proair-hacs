@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connetti il tuo account ProAir",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "pin": {
+        "title": "PIN della centralina",
+        "description": "Il PIN online della tua centralina ProAir (di fabbrica è spesso 1234).",
+        "data": {
+          "pin": "PIN"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Aggiorna le credenziali ProAir",
+        "description": "La sessione per {email} non è più valida. Inserisci di nuovo la password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Email o password non corrette",
+      "invalid_pin": "PIN non valido per questa centralina",
+      "cannot_connect": "Impossibile contattare il servizio ProAir",
+      "no_control_units": "Nessuna centralina trovata su questo account"
+    },
+    "abort": {
+      "already_configured": "Questo account ProAir è già configurato",
+      "reauth_successful": "Ri-autenticazione completata"
+    }
+  }
+}
